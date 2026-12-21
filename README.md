@@ -7,7 +7,7 @@ Desenvolvo aplicações web, integrações e soluções com inteligência artifi
 ## 💻 Sobre mim
 
 - 🚀 Desenvolvimento de sistemas Full Stack
-- 🤖 IA generativa, RAG e integração com LLMs
+- 🤖  Agentes de IA com LangChain, LangGraph e RAG e integração com LLMs
 - 🔗 APIs, integrações e automação de processos
 - 🗄️ Modelagem de dados e persistência
 - 🧪 Testes automatizados e manutenção de aplicações
